@@ -1,6 +1,6 @@
 ## Chart
 
-| OS  | System Root Certificates | User Installed Certificates | Revocation |
+| OS  | System Root Certificates | User Installed Certificates | Certificate Revocation |
 | ------------- | ------------- | ------------- | ------------- |
 | Android | Supported :heavy_check_mark: | Not Supported :no_entry: <sup>1, 2</sup>  | TBD :question: |
 | iOS | Not Supported :no_entry: <sup>3</sup> | Not Supported :no_entry: <sup>3</sup> | TBD :question: |
