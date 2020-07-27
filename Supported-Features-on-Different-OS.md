@@ -2,9 +2,9 @@
 
 | OS  | System Root Certificates | User Installed Certificates | Certificate Revocation |
 | ------------- | ------------- | ------------- | ------------- |
-| Android | Supported :heavy_check_mark: | Not Supported :no_entry: <sup>1, 2</sup>  | TBD :question: |
-| iOS | Not Supported :no_entry: <sup>3</sup> | Not Supported :no_entry: <sup>3</sup> | TBD :question: |
-| MacOS | Supported :heavy_check_mark:  | Supported :heavy_check_mark: | TBD :question: |
+| Android | Supported :heavy_check_mark: | Not Supported :no_entry: <sup>1, 2</sup>  | Not Supported :no_entry: |
+| iOS | Not Supported :no_entry: <sup>3</sup> | Not Supported :no_entry: <sup>3</sup> | Not Supported :no_entry: |
+| MacOS | Supported :heavy_check_mark:  | Supported :heavy_check_mark: | Supported :heavy_check_mark: |
 | Windows | Supported :heavy_check_mark: | Supported :heavy_check_mark: | TBD :question: |
 | Linux | TBA :pray: | TBA :pray: | TBA :pray: |
 
