@@ -8,10 +8,7 @@
 
 Using https://github.com/subosito/flutter-action to run:
 
-* flutter build
-* flutter test
-* flutter build windows (upcoming)
-* flutter build macos (upcoming)
+* flutter build && test on ubuntu, windows and macos
 
 ## Operational tests
 
